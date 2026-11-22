@@ -4,7 +4,7 @@ I'm a embedded software engineer with a B.S. in Electrical Engineering and minor
 
 - 🌐 Portfolio: [cadenrotis.github.io/Portfolio](https://cadenrotis.github.io/Portfolio/)
 
-## My Work
+## 💻 My Work
 
 ### Web & Full-Stack
 
