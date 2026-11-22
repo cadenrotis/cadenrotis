@@ -25,3 +25,4 @@ I'm a embedded software engineer with a B.S. in Electrical Engineering and minor
 ## 📫 Get in Touch
 
 - Email: cadenotis@gmail.com
+- LinkedIn: https://www.linkedin.com/in/cadenotis
