@@ -1,6 +1,6 @@
 # Hi, I'm [Caden Otis](https://github.com/cadenrotis) 👋
 
-I'm a embedded software engineer with a B.S. in Electrical Engineering and minor in Computer Science from Iowa State University. I enjoy low-level systems work, digital design, and building software end to end.
+I'm an embedded software engineer with a B.S. in Electrical Engineering and minor in Computer Science from Iowa State University. I enjoy low-level systems work, digital design, and building software end to end.
 
 - 🌐 Portfolio: [cadenrotis.github.io/Portfolio](https://cadenrotis.github.io/Portfolio/)
 
